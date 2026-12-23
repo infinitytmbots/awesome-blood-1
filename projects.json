@@ -415,6 +415,12 @@
       "description": "Proof-of-concept GDExtension bindings that connect Blood to Godot 4.8."
     },
     {
+      "name": "mongo.blood",
+      "category": "Libraries",
+      "url": "https://github.com/infinitytmbots/mongo.blood",
+      "description": "An early MongoDB client in pure Blood, with transactions, change streams, connection pooling and replica set failover."
+    },
+    {
       "name": "PostShiba for Blood",
       "category": "Libraries",
       "url": "https://github.com/postshiba/postshiba-blood",
