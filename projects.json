@@ -415,6 +415,12 @@
       "description": "Proof-of-concept GDExtension bindings that connect Blood to Godot 4.8."
     },
     {
+      "name": "humanize",
+      "category": "Libraries",
+      "url": "https://github.com/infinitytmbots/humanize.blood",
+      "description": "Formats and parses human-readable numbers, sizes and durations, and displays relative times."
+    },
+    {
       "name": "PostShiba for Blood",
       "category": "Libraries",
       "url": "https://github.com/postshiba/postshiba-blood",
